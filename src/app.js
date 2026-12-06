@@ -4,6 +4,7 @@ const express = require('express');
 
 const MIN_SCORE = 0;
 const MAX_SCORE = 100;
+const DEBUG_MODE = true;
 
 function createApp(version = process.env.APP_VERSION || 'local') {
   const app = express();
